@@ -1,0 +1,27 @@
+
+--- Testing Screenshot 2026-02-25 152111.png ---
+{
+  "success": true,
+  "value": 3.07,
+  "type": "pH",
+  "status": "Acidic",
+  "raw_text": "=a\n\na na"
+}
+
+--- Testing Screenshot 2026-02-25 152533.png ---
+{
+  "success": true,
+  "value": 1.0,
+  "type": "pH",
+  "status": "Acidic",
+  "raw_text": ""
+}
+
+--- Testing testk1.jpg ---
+{
+  "success": true,
+  "value": 4.51,
+  "type": "pH",
+  "status": "Acidic",
+  "raw_text": ""
+}
